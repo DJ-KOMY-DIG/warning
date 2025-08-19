@@ -1,0 +1,15 @@
+body {
+    background-color: red;
+}
+
+.warning {
+    position: relative;
+    margin: 0 auto;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 200px;
+    color: white;
+}
+
+p {
+    text-align: center;
+}
